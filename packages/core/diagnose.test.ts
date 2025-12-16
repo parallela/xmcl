@@ -7,6 +7,7 @@ import { describe, test, expect, beforeEach, vi } from 'vitest'
 
 vi.mock('./utils')
 
+
 const resolvedLib = {
   name: 'com.mojang:patchy:1.1',
   download: {
